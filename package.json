@@ -1,0 +1,17 @@
+{
+  "name": "answer-win-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Answer Win $100 game",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server ./ --port=3000"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5"
+  }
+}
